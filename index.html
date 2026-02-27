@@ -1,0 +1,2466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beacon Chapter Circle | Book Marketing & Author Visibility</title>
+    <meta name="description" content="Beacon Chapter Circle helps authors gain visibility. Research-driven, data-backed marketing strategy built for your specific book, your specific genre, and your specific readers.">
+    <style>
+        /* ===== RESET & BASE ===== */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #2c2c2c;
+            background-color: #f5f2ed;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ===== TYPOGRAPHY ===== */
+        h1, h2, h3, h4 {
+            font-family: 'Georgia', serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .section-label {
+            font-family: 'Trebuchet MS', 'Arial', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: #c4956a;
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        /* ===== LAYOUT ===== */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 5rem 0;
+        }
+
+        /* ===== NAVIGATION ===== */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(26, 32, 44, 0.97);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(196, 149, 106, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .nav-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+        }
+
+        .nav-logo-img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(196, 149, 106, 0.4);
+        }
+
+        .nav-logo-text {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .nav-logo-name {
+            font-family: 'Georgia', serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #c4956a;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+
+        .nav-logo-sub {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.6rem;
+            color: rgba(255,255,255,0.5);
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #c4956a;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 2px;
+            background: #c4956a;
+            transition: all 0.3s ease;
+        }
+
+        /* ===== HERO SECTION ===== */
+        #hero {
+            background: linear-gradient(135deg, #1a202c 0%, #2d3748 50%, #1a202c 100%);
+            color: white;
+            padding: 10rem 0 6rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at 30% 50%, rgba(196, 149, 106, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .hero-company-logo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(196, 149, 106, 0.5);
+            margin-bottom: 1.5rem;
+            box-shadow: 0 0 30px rgba(196, 149, 106, 0.15);
+        }
+
+        .hero-badge {
+            display: inline-block;
+            border: 1px solid rgba(196, 149, 106, 0.4);
+            padding: 0.5rem 1.5rem;
+            border-radius: 2rem;
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: #c4956a;
+            margin-bottom: 2rem;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 0.5rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-title-accent {
+            color: #c4956a;
+            font-style: italic;
+        }
+
+        .hero-subtitle {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 650px;
+            margin: 1.5rem auto 1rem;
+            line-height: 1.8;
+        }
+
+        .hero-tagline {
+            font-style: italic;
+            color: #c4956a;
+            font-size: 1.05rem;
+            margin: 1.5rem 0 2.5rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #c4956a;
+            display: block;
+        }
+
+        .hero-stat-label {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.65rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 0.25rem;
+        }
+
+        /* ===== REALITY SECTION ===== */
+        #reality {
+            background: #f5f2ed;
+        }
+
+        #reality h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        #reality .section-subtitle {
+            text-align: center;
+            font-style: italic;
+            color: #666;
+            margin-bottom: 3rem;
+            font-size: 1rem;
+        }
+
+        .reality-text {
+            font-size: 1rem;
+            color: #444;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .reality-blockquote {
+            border-left: 3px solid #c4956a;
+            padding: 1.5rem 2rem;
+            margin: 2.5rem 0;
+            font-style: italic;
+            font-size: 1.05rem;
+            color: #2c2c2c;
+            line-height: 1.8;
+            background: rgba(196, 149, 106, 0.05);
+        }
+
+        .reality-card {
+            border-left: 3px solid #c4956a;
+            padding: 1.5rem 2rem;
+            margin-bottom: 1.5rem;
+            background: white;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .reality-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.75rem;
+            color: #1a202c;
+        }
+
+        .reality-card p {
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* ===== ABOUT SECTION ===== */
+        #about {
+            background: #f5f2ed;
+            padding-top: 3rem;
+        }
+
+        .about-header {
+            background: #1a202c;
+            text-align: center;
+            padding: 3rem 2rem;
+            margin-bottom: 3rem;
+            border-radius: 4px;
+        }
+
+        .about-photo-container {
+            margin-bottom: 1.5rem;
+        }
+
+        .about-photo {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(196, 149, 106, 0.5);
+            box-shadow: 0 0 30px rgba(196, 149, 106, 0.15);
+        }
+
+        .about-photo-placeholder {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 3px dashed rgba(196, 149, 106, 0.5);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(196, 149, 106, 0.08);
+        }
+
+        .about-photo-placeholder span {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.6rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: rgba(196, 149, 106, 0.6);
+            text-align: center;
+            line-height: 1.4;
+        }
+
+        .about-monogram {
+            font-family: 'Georgia', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #c4956a;
+            letter-spacing: 0.1em;
+            margin-top: 1rem;
+        }
+
+        .about-monogram-sub {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 0.5rem;
+        }
+
+        .about-name {
+            font-size: 2rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .about-title {
+            color: #c4956a;
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 0.25rem;
+        }
+
+        .about-role {
+            color: #888;
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 0.1em;
+            font-style: italic;
+        }
+
+        .about-text {
+            font-size: 1rem;
+            color: #444;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .about-blockquote {
+            border-left: 3px solid #c4956a;
+            padding: 1.5rem 2rem;
+            margin: 2.5rem 0;
+            font-style: italic;
+            font-size: 1.05rem;
+            color: #2c2c2c;
+            line-height: 1.8;
+            background: rgba(196, 149, 106, 0.05);
+        }
+
+        .about-values {
+            margin: 2rem 0;
+        }
+
+        .about-values li {
+            list-style: none;
+            padding: 0.3rem 0;
+            font-size: 0.95rem;
+            color: #444;
+        }
+
+        .about-values li::before {
+            content: '✓';
+            color: #c4956a;
+            margin-right: 0.75rem;
+            font-weight: 700;
+        }
+
+        .about-skills-box {
+            background: rgba(196, 149, 106, 0.08);
+            padding: 2rem;
+            border-radius: 4px;
+            margin-top: 2rem;
+        }
+
+        .about-skills-box h3 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-skills-box li {
+            list-style: none;
+            padding: 0.3rem 0;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .about-skills-box li::before {
+            content: '•';
+            color: #c4956a;
+            margin-right: 0.75rem;
+        }
+
+        /* ===== PHILOSOPHY SECTION ===== */
+        #philosophy {
+            background: #1a202c;
+            color: white;
+        }
+
+        #philosophy h2 {
+            font-size: 2rem;
+            color: white;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .philosophy-quote {
+            font-style: italic;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 700px;
+            margin: 0 auto 3rem;
+            font-size: 1rem;
+            line-height: 1.8;
+            border-top: 1px solid rgba(196, 149, 106, 0.3);
+            border-bottom: 1px solid rgba(196, 149, 106, 0.3);
+            padding: 1.5rem 0;
+        }
+
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .philosophy-item {
+            border-top: 1px solid rgba(196, 149, 106, 0.3);
+            padding-top: 1.5rem;
+        }
+
+        .philosophy-number {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            color: #c4956a;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+
+        .philosophy-item h3 {
+            font-size: 1.05rem;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+
+        .philosophy-item p {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.7;
+        }
+
+        /* ===== HOW IT WORKS ===== */
+        #process {
+            background: #f5f2ed;
+        }
+
+        #process h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .process-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 3rem;
+            font-size: 1rem;
+        }
+
+        .process-step {
+            background: white;
+            border-radius: 4px;
+            padding: 1.5rem 2rem;
+            margin-bottom: 1rem;
+            border-left: 3px solid #c4956a;
+            position: relative;
+        }
+
+        .process-step-number {
+            color: #c4956a;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-right: 0.5rem;
+        }
+
+        .process-step h3 {
+            display: inline;
+            font-size: 1rem;
+        }
+
+        .process-step p {
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* ===== STATS BAR ===== */
+        .stats-bar {
+            background: #1a202c;
+            padding: 3rem 0;
+        }
+
+        .stats-bar-inner {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #c4956a;
+            display: block;
+        }
+
+        .stat-label {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.65rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 0.25rem;
+        }
+
+        /* ===== SERVICES ===== */
+        #services {
+            background: #f5f2ed;
+        }
+
+        #services h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .services-subtitle {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 3rem;
+            font-size: 1rem;
+        }
+
+        .service-card {
+            border-left: 3px solid #c4956a;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            background: white;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .service-label {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            color: #c4956a;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 0.25rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .service-for {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            color: #8b9467;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+
+        .service-list {
+            list-style: none;
+        }
+
+        .service-list li {
+            font-size: 0.85rem;
+            color: #555;
+            padding: 0.2rem 0;
+        }
+
+        .service-list li::before {
+            content: '•';
+            color: #c4956a;
+            margin-right: 0.5rem;
+        }
+
+        /* ===== DETAILED PROCESS ===== */
+        #detailed-process {
+            background: #f5f2ed;
+        }
+
+        #detailed-process h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .detailed-subtitle {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 3rem;
+        }
+
+        .detail-step {
+            border-left: 3px solid #c4956a;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            background: white;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .detail-step-label {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            color: #c4956a;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+        }
+
+        .detail-step h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .detail-step p {
+            font-size: 0.9rem;
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 0.75rem;
+        }
+
+        .detail-step .detail-blockquote {
+            border-left: 2px solid #c4956a;
+            padding: 0.75rem 1rem;
+            font-style: italic;
+            font-size: 0.85rem;
+            color: #666;
+            background: rgba(196, 149, 106, 0.05);
+            margin-top: 0.75rem;
+        }
+
+        .detail-step ul {
+            list-style: none;
+            margin-top: 0.75rem;
+        }
+
+        .detail-step ul li {
+            font-size: 0.85rem;
+            color: #555;
+            padding: 0.2rem 0;
+        }
+
+        .detail-step ul li::before {
+            content: '•';
+            color: #c4956a;
+            margin-right: 0.5rem;
+        }
+
+        /* ===== WHO I WORK WITH ===== */
+        #fit {
+            background: #f5f2ed;
+        }
+
+        #fit h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .fit-subtitle {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 3rem;
+        }
+
+        .fit-box {
+            padding: 2rem;
+            border-radius: 4px;
+            margin-bottom: 1.5rem;
+        }
+
+        .fit-yes {
+            background: white;
+            border-left: 3px solid #8b9467;
+        }
+
+        .fit-no {
+            background: white;
+            border-left: 3px solid #c4956a;
+        }
+
+        .fit-box h3 {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .fit-yes h3 {
+            color: #8b9467;
+        }
+
+        .fit-no h3 {
+            color: #c4956a;
+        }
+
+        .fit-box li {
+            list-style: none;
+            padding: 0.3rem 0;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .fit-yes li::before {
+            content: '✓';
+            color: #8b9467;
+            margin-right: 0.75rem;
+            font-weight: 700;
+        }
+
+        .fit-no li::before {
+            content: '✕';
+            color: #c4956a;
+            margin-right: 0.75rem;
+            font-weight: 700;
+        }
+
+        .author-categories {
+            margin-top: 2rem;
+        }
+
+        .author-categories h3 {
+            text-align: center;
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .category-card {
+            background: white;
+            padding: 2rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+            border-left: 3px solid #c4956a;
+        }
+
+        .category-card h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .category-card p {
+            font-size: 0.85rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* ===== GENRE EXPERTISE ===== */
+        #genres {
+            background: #f5f2ed;
+        }
+
+        #genres h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .genres-subtitle {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 3rem;
+        }
+
+        .genre-card {
+            border-left: 3px solid #c4956a;
+            padding: 1.25rem 1.5rem;
+            margin-bottom: 1rem;
+            background: white;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .genre-card h3 {
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .genre-card p {
+            font-size: 0.85rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .genre-card .genre-note {
+            font-style: italic;
+            color: #c4956a;
+            font-size: 0.8rem;
+            margin-top: 0.25rem;
+        }
+
+        /* ===== CASE STUDIES ===== */
+        #cases {
+            background: #f5f2ed;
+        }
+
+        #cases h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .cases-subtitle {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 3rem;
+        }
+
+        .case-card {
+            background: white;
+            border-left: 3px solid #c4956a;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .case-label {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            color: #8b9467;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            background: rgba(139, 148, 103, 0.1);
+            display: inline-block;
+            padding: 0.2rem 0.75rem;
+            border-radius: 2rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .case-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .case-card > p {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .case-stats {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            background: #1a202c;
+            padding: 1.25rem;
+            border-radius: 4px;
+            margin-bottom: 1.5rem;
+        }
+
+        .case-stat {
+            text-align: center;
+            flex: 1;
+            min-width: 80px;
+        }
+
+        .case-stat-num {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #c4956a;
+            display: block;
+        }
+
+        .case-stat-label {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.6rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .case-problems h4 {
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-family: 'Trebuchet MS', sans-serif;
+        }
+
+        .case-problems li {
+            list-style: none;
+            font-size: 0.85rem;
+            color: #555;
+            padding: 0.3rem 0;
+            line-height: 1.6;
+        }
+
+        .case-problems li::before {
+            content: '→';
+            color: #c4956a;
+            margin-right: 0.5rem;
+        }
+
+        .case-direction {
+            border-left: 2px solid #8b9467;
+            padding: 1rem 1.25rem;
+            margin-top: 1.25rem;
+            background: rgba(139, 148, 103, 0.05);
+        }
+
+        .case-direction-label {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            color: #8b9467;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .case-direction p {
+            font-size: 0.85rem;
+            color: #555;
+            line-height: 1.7;
+        }
+
+        /* ===== DIFFERENCE ===== */
+        #difference {
+            background: #1a202c;
+            color: white;
+        }
+
+        #difference h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .diff-item {
+            padding: 1.5rem 0;
+            border-top: 1px solid rgba(196, 149, 106, 0.2);
+        }
+
+        .diff-number {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            color: #c4956a;
+            margin-bottom: 0.5rem;
+        }
+
+        .diff-item h3 {
+            font-size: 1.1rem;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+
+        .diff-item p {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.7;
+        }
+
+        /* ===== COMPARISON ===== */
+        #comparison {
+            background: #f5f2ed;
+        }
+
+        #comparison h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .comparison-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 3rem;
+        }
+
+        .comparison-block {
+            background: white;
+            border-radius: 4px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            border-left: 3px solid #c4956a;
+        }
+
+        .generic-label {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            color: #c4956a;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .generic-text {
+            font-size: 0.9rem;
+            color: #999;
+            text-decoration: line-through;
+            font-style: italic;
+            margin-bottom: 1.25rem;
+            padding-bottom: 1.25rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .actual-label {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            color: #8b9467;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .actual-text {
+            font-size: 0.9rem;
+            color: #2c2c2c;
+            line-height: 1.7;
+            border-left: 2px solid #8b9467;
+            padding-left: 1rem;
+        }
+
+        /* ===== FAQ ===== */
+        #faq {
+            background: #f5f2ed;
+        }
+
+        #faq h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .faq-item {
+            background: white;
+            border-left: 3px solid #c4956a;
+            padding: 1.5rem 2rem;
+            margin-bottom: 1rem;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .faq-item h3 {
+            font-size: 1rem;
+            margin-bottom: 0.75rem;
+            color: #1a202c;
+        }
+
+        .faq-item p {
+            font-size: 0.9rem;
+            color: #555;
+            line-height: 1.7;
+        }
+
+        /* ===== CONTACT ===== */
+        #contact {
+            background: #f5f2ed;
+        }
+
+        #contact h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 3rem;
+            font-size: 1rem;
+        }
+
+        .contact-text {
+            font-size: 1rem;
+            color: #444;
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .contact-info {
+            margin-bottom: 2rem;
+        }
+
+        .contact-info-item {
+            margin-bottom: 1rem;
+        }
+
+        .contact-info-label {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: #c4956a;
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-info-value {
+            font-size: 1rem;
+            color: #2c2c2c;
+        }
+
+        .contact-info-value a {
+            color: #2c2c2c;
+            text-decoration: none;
+            border-bottom: 1px solid #c4956a;
+            transition: color 0.3s ease;
+        }
+
+        .contact-info-value a:hover {
+            color: #c4956a;
+        }
+
+        .contact-promise {
+            border-left: 3px solid #c4956a;
+            padding: 1.25rem 1.5rem;
+            background: rgba(196, 149, 106, 0.05);
+            margin: 2rem 0;
+            font-size: 0.9rem;
+            color: #555;
+            line-height: 1.7;
+        }
+
+        .contact-cta {
+            background: rgba(196, 149, 106, 0.08);
+            padding: 2rem;
+            border-radius: 4px;
+            border-left: 3px solid #8b9467;
+        }
+
+        .contact-cta h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-cta p {
+            font-size: 0.9rem;
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-cta a {
+            color: #1a202c;
+            font-weight: 700;
+            text-decoration: none;
+            border-bottom: 1px solid #c4956a;
+        }
+
+        .contact-cta a:hover {
+            color: #c4956a;
+        }
+
+        .contact-final-quote {
+            background: #1a202c;
+            padding: 2rem;
+            border-radius: 4px;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .contact-final-quote p {
+            color: #c4956a;
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-final-quote span {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.85rem;
+        }
+
+        /* ===== CONTACT FORM ===== */
+        .contact-form-wrapper {
+            background: white;
+            border-left: 3px solid #c4956a;
+            border-radius: 0 4px 4px 0;
+            padding: 2.5rem;
+            margin: 2.5rem 0;
+        }
+
+        .contact-form-wrapper h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: #1a202c;
+        }
+
+        .contact-form-wrapper .form-intro {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .contact-form .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-form label {
+            display: block;
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: #c4956a;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .contact-form label .required {
+            color: #c4956a;
+        }
+
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form input[type="url"],
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: 'Georgia', serif;
+            font-size: 0.95rem;
+            color: #2c2c2c;
+            background: #fafaf8;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+            -webkit-appearance: none;
+            appearance: none;
+        }
+
+        .contact-form input[type="text"]:focus,
+        .contact-form input[type="email"]:focus,
+        .contact-form input[type="url"]:focus,
+        .contact-form select:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #c4956a;
+            box-shadow: 0 0 0 3px rgba(196, 149, 106, 0.15);
+        }
+
+        .contact-form input::placeholder,
+        .contact-form textarea::placeholder {
+            color: #bbb;
+            font-style: italic;
+        }
+
+        .contact-form select {
+            cursor: pointer;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23c4956a' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            padding-right: 2.5rem;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .contact-form .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .contact-form .form-hint {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            color: #999;
+            margin-top: 0.35rem;
+            font-style: italic;
+        }
+
+        .contact-form .submit-btn {
+            display: inline-block;
+            background: #1a202c;
+            color: #c4956a;
+            border: 2px solid #c4956a;
+            padding: 1rem 2.5rem;
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            margin-top: 0.5rem;
+        }
+
+        .contact-form .submit-btn:hover {
+            background: #c4956a;
+            color: #1a202c;
+        }
+
+        .contact-form .form-footer {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #eee;
+        }
+
+        .contact-form .form-footer p {
+            font-size: 0.8rem;
+            color: #999;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        .contact-form .form-footer p strong {
+            color: #666;
+            font-style: normal;
+        }
+
+        @media (max-width: 768px) {
+            .contact-form .form-row {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #1a202c;
+            color: white;
+            text-align: center;
+            padding: 3rem 0;
+            border-top: 1px solid rgba(196, 149, 106, 0.2);
+        }
+
+        .footer-logo-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(196, 149, 106, 0.4);
+            margin-bottom: 1rem;
+        }
+
+        .footer-name {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .footer-company {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.75rem;
+            color: #c4956a;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 0.25rem;
+        }
+
+        .footer-title {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.7rem;
+            color: rgba(255, 255, 255, 0.5);
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-tagline {
+            font-style: italic;
+            color: #c4956a;
+            font-size: 0.85rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-email {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-email a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(196, 149, 106, 0.4);
+            transition: color 0.3s ease;
+        }
+
+        .footer-email a:hover {
+            color: #c4956a;
+        }
+
+        .footer-copy {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: #1a202c;
+                flex-direction: column;
+                padding: 1rem 2rem 2rem;
+                gap: 1rem;
+                border-bottom: 1px solid rgba(196, 149, 106, 0.2);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .hero-stats {
+                gap: 1.5rem;
+            }
+
+            .hero-company-logo {
+                width: 80px;
+                height: 80px;
+            }
+
+            .about-photo {
+                width: 110px;
+                height: 110px;
+            }
+
+            .about-photo-placeholder {
+                width: 110px;
+                height: 110px;
+            }
+
+            .philosophy-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-bar-inner {
+                gap: 2rem;
+            }
+
+            .case-stats {
+                gap: 1rem;
+            }
+
+            .container {
+                padding: 0 1.25rem;
+            }
+
+            section {
+                padding: 3.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <img src="Beacon Chapter Circle emblem.png" alt="Beacon Chapter Circle Logo" class="nav-logo-img">
+                <div class="nav-logo-text">
+                    <span class="nav-logo-name">Beacon Chapter Circle</span>
+                    <span class="nav-logo-sub">Book Marketing & Author Visibility</span>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#reality">The Reality</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#cases">Case Studies</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" onclick="toggleNav()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="container">
+            <img src="Beacon Chapter Circle emblem.png" alt="Beacon Chapter Circle" class="hero-company-logo">
+            <br>
+            <span class="hero-badge">Author Visibility & Book Marketing Strategist</span>
+            <h1 class="hero-title">Your Book Is Not the Problem.<br><span class="hero-title-accent">Your Visibility Is.</span></h1>
+            <p class="hero-subtitle">Beacon Chapter Circle helps authors whose books deserve bigger audiences actually reach them. Research-driven, data-backed visibility strategy built for your specific book, your specific genre, and your specific readers.</p>
+            <p class="hero-tagline">"We make good books findable."</p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-number">10+</span>
+                    <span class="hero-stat-label">Genres Mastered</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">100%</span>
+                    <span class="hero-stat-label">Custom Strategies</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">48hr</span>
+                    <span class="hero-stat-label">Response Time</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">0</span>
+                    <span class="hero-stat-label">Generic Templates</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE REALITY -->
+    <section id="reality">
+        <div class="container">
+            <p class="section-label">The Reality</p>
+            <h2>This Is What We Keep Seeing</h2>
+            <p class="section-subtitle">Authors with genuinely excellent books, sitting invisible while lesser works dominate the bestseller lists.</p>
+
+            <p class="reality-text">You poured years into writing a book you are proud of. You published it. The early response was encouraging. A few strong reviews. Maybe a trade publication noticed. Maybe you won an award. Readers who find your book genuinely love it.</p>
+            <p class="reality-text">But then nothing happens.</p>
+            <p class="reality-text">Your Amazon ranking sits in the millions. Your book has 8 ratings after three years. Your genre is booming, but your sales are flat. Your competitors have thousands of reviews while you have a handful. You start wondering if your book just was not good enough.</p>
+
+            <div class="reality-blockquote">
+                It was good enough. It is good enough. The readers who would love your book simply do not know it exists. That is not a quality problem. That is a visibility problem. And visibility problems have solutions.
+            </div>
+
+            <div class="reality-card">
+                <h3>The Algorithm Forgot You</h3>
+                <p>Amazon's algorithm rewards momentum. Books that sell get shown to more people, which drives more sales, which drives more visibility. Without hitting the initial velocity threshold, books get buried, not because they failed, but because the algorithm never gave them a fair chance.</p>
+            </div>
+
+            <div class="reality-card">
+                <h3>Your Genre Changed Around You</h3>
+                <p>Maybe you published a hockey romance before BookTok made it explode. Maybe your category is now dominated by authors pricing at $0.99 while yours sits at $12.99. The genre shifted. Your positioning did not shift with it.</p>
+            </div>
+
+            <div class="reality-card">
+                <h3>Your Readers Love You. They Just Cannot Find You.</h3>
+                <p>You have a 4.7 rating. Every review is passionate. But you have 15 ratings instead of 1,500. The product works. The pipeline to the product does not exist yet. That is exactly what Beacon Chapter Circle builds.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <div class="about-header">
+                <div class="about-photo-container">
+                    <img src="CALLA ROWAN.png" alt="Calla Rowan - Coordinator, Beacon Chapter Circle" class="hero-company-logo">
+                </div>
+                <div class="about-monogram">Beacon Chapter Circle</div>
+                <div class="about-monogram-sub">Coordinator & Founder</div>
+            </div>
+
+            <p class="section-label">About</p>
+            <h2 class="about-name">Calla Rowan</h2>
+            <p class="about-title">Book Marketing Strategist & Author Visibility Expert</p>
+            <p class="about-role">Coordinator, Beacon Chapter Circle</p>
+
+            <br>
+
+            <p class="about-text">Calla Rowan is the Coordinator of Beacon Chapter Circle, a reader-focused initiative dedicated to connecting thoughtful readers with books that deserve wider recognition. As a book marketing strategist and author visibility expert, she specializes in transforming invisible books into discovered stories through strategic positioning, genuine reader engagement, and honest, data-driven analysis.</p>
+
+            <p class="about-text">Before recommending a strategy, Calla spends significant time analyzing each author's specific situation. She looks at Amazon rankings, category positioning, keyword visibility, pricing dynamics, review sentiment, competitive landscape, format availability, and audience pathways.</p>
+
+            <p class="about-text">She reads the reviews. She studies the competitors. She maps the communities where readers of that genre actually discover books. By the time she reaches out to an author or presents a strategy, she already understands their market position better than most people in their professional orbit.</p>
+
+            <div class="about-blockquote">
+                Calla did not start this work because she loves marketing. She started because she kept finding books that were genuinely excellent, sitting at BSR rankings in the millions with a handful of ratings. The gap between quality and visibility bothered her. It still does.
+            </div>
+
+            <p class="about-text">Calla only reaches out to authors when their book feels like a genuine fit for the kind of conversations the thoughtful readers she works with through Beacon Chapter Circle genuinely enjoy. Her approach is calm, respectful, and rooted in a deep belief that the right books deserve to find the right readers, and that strategic visibility work, done with integrity, is how that connection happens.</p>
+
+            <p class="about-text">Her approach is honest, direct, and respectful. If your book has a pricing problem, she will say so. If your categories are wrong, she will show you. If your competitor is outperforming you because of strategy rather than quality, she will explain exactly how.</p>
+
+            <ul class="about-values">
+                <li>Research before recommendation</li>
+                <li>Honesty over flattery</li>
+                <li>Author-specific strategy</li>
+                <li>Every genre respected equally</li>
+                <li>Transparency in process</li>
+                <li>No inflated projections</li>
+            </ul>
+
+            <div class="about-skills-box">
+                <h3>What Beacon Chapter Circle Brings to Every Engagement</h3>
+                <ul>
+                    <li>Deep Amazon algorithm and marketplace knowledge</li>
+                    <li>Genre-specific pricing and positioning expertise</li>
+                    <li>Competitive landscape analysis across 10+ genres</li>
+                    <li>BookTok, Bookstagram, and digital discovery strategy</li>
+                    <li>Review sentiment analysis and reader behavior mapping</li>
+                    <li>Series read-through funnel architecture</li>
+                    <li>Comp author audience identification and targeting</li>
+                    <li>Cross-community audience building</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section id="philosophy">
+        <div class="container">
+            <p class="section-label" style="text-align:center;">Our Philosophy</p>
+            <h2>Every Good Book Deserves a Visibility Strategy as Thoughtful as the Writing Itself</h2>
+
+            <div class="philosophy-quote">
+                "We do not send the same email to every author. We do not offer the same strategy to every book. We do the work of understanding your specific situation before we say a single word about what you should do next."
+            </div>
+
+            <div class="philosophy-grid">
+                <div class="philosophy-item">
+                    <p class="philosophy-number">01</p>
+                    <h3>Research First, Always</h3>
+                    <p>Every recommendation is grounded in verifiable data, not assumptions. We never propose a strategy without deep analysis of your market position, competitive landscape, and reader behavior.</p>
+                </div>
+                <div class="philosophy-item">
+                    <p class="philosophy-number">02</p>
+                    <h3>Problems First, Not Services</h3>
+                    <p>We open by showing you what we discovered about your market position. Trust is built through demonstrated expertise, not sales tactics.</p>
+                </div>
+                <div class="philosophy-item">
+                    <p class="philosophy-number">03</p>
+                    <h3>Industry Language, Not Jargon</h3>
+                    <p>Series read-through funnel design. Comp author audience migration. Algorithmic repositioning. These are the real strategic concepts that drive book visibility.</p>
+                </div>
+                <div class="philosophy-item">
+                    <p class="philosophy-number">04</p>
+                    <h3>Your Book, Your Strategy</h3>
+                    <p>A WWII historical fiction novelist with 15 ratings needs a fundamentally different approach than a YA hockey romance author with 145. Every strategy is built from scratch.</p>
+                </div>
+                <div class="philosophy-item">
+                    <p class="philosophy-number">05</p>
+                    <h3>Honest About Limitations</h3>
+                    <p>We will never promise you a bestseller. We will never invent statistics. You get the truth, delivered with respect, backed by data.</p>
+                </div>
+                <div class="philosophy-item">
+                    <p class="philosophy-number">06</p>
+                    <h3>Equal Rigor for All Genres</h3>
+                    <p>A children's picture book about wind gets the same analytical depth as a WWII historical novel. The market dynamics differ. The rigor does not.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="process">
+        <div class="container">
+            <p class="section-label" style="text-align:center;">How It Works</p>
+            <h2>What Happens When You Send Us Your Book</h2>
+            <p class="process-subtitle">Working with Beacon Chapter Circle feels different from the first interaction. Here is why.</p>
+
+            <div class="process-step">
+                <span class="process-step-number">1</span>
+                <h3>You send us your Amazon link</h3>
+                <p>That is all we need to start. No lengthy questionnaire. No sales call. Just your book's Amazon URL.</p>
+            </div>
+
+            <div class="process-step">
+                <span class="process-step-number">2</span>
+                <h3>We do the research most marketers skip</h3>
+                <p>We analyze your BSR, categories, keywords, pricing, reviews, competitors, and audience pathways. This takes real time and genuine attention.</p>
+            </div>
+
+            <div class="process-step">
+                <span class="process-step-number">3</span>
+                <h3>We send you what we found</h3>
+                <p>Not a sales pitch. Not a template. A specific, data-backed analysis of your book's market position and the three biggest visibility problems we identified.</p>
+            </div>
+
+            <div class="process-step">
+                <span class="process-step-number">4</span>
+                <h3>You decide if it resonates</h3>
+                <p>If our analysis matches what you have been experiencing, we talk about next steps. No pressure either way.</p>
+            </div>
+
+            <div class="process-step">
+                <span class="process-step-number">5</span>
+                <h3>We build your visibility strategy together</h3>
+                <p>A custom plan addressing your specific problems with specific solutions. Implementation support available at whatever level you need.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <div class="stats-bar">
+        <div class="stats-bar-inner">
+            <div class="stat-item">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">Genres Analyzed</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Custom Strategies</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">48hr</span>
+                <span class="stat-label">Response Time</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">0</span>
+                <span class="stat-label">Generic Templates</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">3</span>
+                <span class="stat-label">Problems Per Book</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="container">
+            <p class="section-label" style="text-align:center;">What We Do</p>
+            <h2>Visibility Services Built Around Your Specific Situation</h2>
+            <p class="services-subtitle">We figure out exactly what is standing between your book and its readers, and then we build the visibility strategy to remove those barriers.</p>
+
+            <div class="service-card">
+                <p class="service-label">Service 01</p>
+                <h3>Author Visibility Audit</h3>
+                <p class="service-for">The Starting Point</p>
+                <p>A comprehensive analysis of your book's current market position, not a surface-level glance, but a deep dive into everything that affects your discoverability and visibility.</p>
+                <ul class="service-list">
+                    <li>Amazon BSR analysis and trend assessment</li>
+                    <li>Category ranking evaluation across all subcategories</li>
+                    <li>Keyword visibility and search gap analysis</li>
+                    <li>Pricing competitiveness vs. direct competitors</li>
+                    <li>Review sentiment analysis and reader language mapping</li>
+                    <li>Three specific visibility problem identifications with evidence</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <p class="service-label">Service 02</p>
+                <h3>Book Launch Visibility Strategy</h3>
+                <p class="service-for">Pre-Launch to 90 Days Post-Launch</p>
+                <p>The first 30 to 90 days after publication determine whether Amazon's algorithm works for you or forgets you.</p>
+                <ul class="service-list">
+                    <li>Pre-launch timeline and milestone planning</li>
+                    <li>ARC (Advance Review Copy) campaign design</li>
+                    <li>Amazon category and keyword optimization</li>
+                    <li>Launch-day pricing and visibility strategy</li>
+                    <li>90-day post-launch visibility roadmap</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <p class="service-label">Service 03</p>
+                <h3>Launch Recovery & Visibility Rescue</h3>
+                <p class="service-for">Books That Missed Their Window</p>
+                <p>Many of the most successful backlist books found their audience months or years after publication through strategic repositioning and visibility work.</p>
+                <ul class="service-list">
+                    <li>Algorithmic repositioning strategy</li>
+                    <li>Promotional pricing calendar design</li>
+                    <li>Review acceleration through ethical ARC outreach</li>
+                    <li>Category and keyword refresh</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <p class="service-label">Service 04</p>
+                <h3>Backlist Revitalization</h3>
+                <p class="service-for">Strong Books With Stagnant Visibility</p>
+                <p>Particularly effective for books published before a genre boom that never got repositioned for maximum visibility.</p>
+                <ul class="service-list">
+                    <li>Complete category and keyword refresh</li>
+                    <li>Pricing repositioning for genre competitiveness</li>
+                    <li>Format expansion recommendations</li>
+                    <li>BookTok/Bookstagram visibility strategy</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <p class="service-label">Service 05</p>
+                <h3>Series Read-Through Funnel</h3>
+                <p class="service-for">Multi-Book Series Authors</p>
+                <p>In series genres like mystery, romance, and fantasy, visibility and revenue depend on readers consuming the full series.</p>
+                <ul class="service-list">
+                    <li>Entry-point pricing strategy (Book 1 at $0.99 or free)</li>
+                    <li>Series-specific advertising plan</li>
+                    <li>Kindle Unlimited enrollment analysis</li>
+                    <li>Cross-book promotion and visibility tactics</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <p class="service-label">Service 06</p>
+                <h3>Amazon Visibility Optimization</h3>
+                <p class="service-for">Any Author Selling on Amazon</p>
+                <p>Often the single highest-impact, lowest-cost change an author can make for immediate visibility gains.</p>
+                <ul class="service-list">
+                    <li>Category research and strategic selection</li>
+                    <li>Backend keyword optimization</li>
+                    <li>Book description rewriting for visibility and conversion</li>
+                    <li>Pricing analysis and recommendations</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <p class="service-label">Service 07</p>
+                <h3>Comp Author Audience Strategy</h3>
+                <p class="service-for">Authors With Clear Read-Alikes</p>
+                <p>Every one of your comp author's readers is a potential reader for you. This service systematically connects you to those readers for maximum visibility.</p>
+                <ul class="service-list">
+                    <li>Comp author identification and validation</li>
+                    <li>Targeted advertising using comp author keywords</li>
+                    <li>Community engagement in comp author reader spaces</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <p class="service-label">Service 08</p>
+                <h3>Author Visibility Platform Building</h3>
+                <p class="service-for">Authors With No Online Presence</p>
+                <p>Many authors have no visible platform beyond their Amazon listing. This builds the infrastructure for ongoing visibility and reader engagement.</p>
+                <ul class="service-list">
+                    <li>Newsletter launch and growth strategy</li>
+                    <li>Social media visibility positioning (BookTok, Bookstagram, etc.)</li>
+                    <li>Content calendar development</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <p class="service-label">Service 09</p>
+                <h3>Cross-Community Visibility Building</h3>
+                <p class="service-for">Authors With Multi-Community Appeal</p>
+                <p>Your intersectional identity is a visibility asset, not a complication.</p>
+                <ul class="service-list">
+                    <li>Identification of all relevant audience communities</li>
+                    <li>Tailored visibility messaging for each community</li>
+                    <li>Advocacy and cultural organization partnerships</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <p class="service-label">Service 10</p>
+                <h3>Pricing & Format Visibility Strategy</h3>
+                <p class="service-for">Authors Priced Out of Their Genre</p>
+                <p>If your Kindle book is $12.99 and your top 20 competitors are $0.99 to $3.99, you are not competing. You are invisible.</p>
+                <ul class="service-list">
+                    <li>Genre-specific pricing analysis</li>
+                    <li>Promotional pricing calendar design</li>
+                    <li>Audiobook production consulting</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- DETAILED PROCESS -->
+    <section id="detailed-process">
+        <div class="container">
+            <p class="section-label" style="text-align:center;">Our Process</p>
+            <h2>From Research to Visibility Results</h2>
+            <p class="detailed-subtitle">Every engagement begins with understanding. We do not prescribe solutions before we have diagnosed the problem.</p>
+
+            <div class="detail-step">
+                <p class="detail-step-label">Step 01</p>
+                <h3>Deep Research</h3>
+                <p>Before any conversation about strategy, we conduct a thorough analysis of your book's current position:</p>
+                <ul>
+                    <li>Amazon BSR and what it tells us about your sales velocity</li>
+                    <li>Category rankings and whether they are helping or hurting your visibility</li>
+                    <li>Keyword visibility for searches your readers are actually making</li>
+                    <li>Pricing relative to every direct competitor on your "also bought" shelf</li>
+                    <li>Review sentiment patterns and reader language</li>
+                    <li>Format availability and missing format gaps</li>
+                    <li>Audience communities that exist for your book but are not connected to you</li>
+                </ul>
+                <div class="detail-blockquote">This research phase is where most of the value lives. The answers are in the data. We just have to find them.</div>
+            </div>
+
+            <div class="detail-step">
+                <p class="detail-step-label">Step 02</p>
+                <h3>Visibility Problem Identification</h3>
+                <p>We identify three specific, verifiable problems preventing your book from reaching its natural audience.</p>
+                <div class="detail-blockquote">Real examples: "Your Kindle price is $12.99 in a category where the top 20 competitors average $3.49." "Your book is miscategorized under Children's Scary Stories when it is actually a lyrical bedtime book." "Your reviewer compared you to Paula Munier. None of Munier's 50,000+ readers are finding your book."</div>
+            </div>
+
+            <div class="detail-step">
+                <p class="detail-step-label">Step 03</p>
+                <h3>Custom Visibility Strategy Development</h3>
+                <p>We build a strategy addressing each identified problem with specific, actionable solutions. Every recommendation includes the reasoning, expected impact, and exact implementation steps.</p>
+                <div class="detail-blockquote">No vague advice. No "you should be on social media more." Concrete, sequenced, measurable action items built for your book, your genre, and your audience.</div>
+            </div>
+
+            <div class="detail-step">
+                <p class="detail-step-label">Step 04</p>
+                <h3>Implementation Support</h3>
+                <p>Depending on the engagement, we either hand off the strategy or work alongside you to execute: writing optimized descriptions, selecting categories, designing pricing calendars, setting up ARC campaigns, or building advertising plans.</p>
+            </div>
+
+            <div class="detail-step">
+                <p class="detail-step-label">Step 05</p>
+                <h3>Measurement & Adjustment</h3>
+                <p>We track BSR movement, review velocity, category rank changes, advertising ROI, and read-through rates. What works gets expanded. What does not gets adjusted. You are never locked into a plan that is not performing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHO I WORK WITH -->
+    <section id="fit">
+        <div class="container">
+            <p class="section-label" style="text-align:center;">Who We Work With</p>
+            <h2>Is This Right for You?</h2>
+            <p class="fit-subtitle">We want to be upfront about who benefits most from working with Beacon Chapter Circle.</p>
+
+            <div class="fit-box fit-yes">
+                <h3>We Are a Great Fit If You...</h3>
+                <ul>
+                    <li>Have at least one published book</li>
+                    <li>Have received positive reader feedback: strong ratings, detailed reviews, trade coverage, or awards</li>
+                    <li>Are serious about building a sustainable author career</li>
+                    <li>Are open to honest, data-driven feedback about your market position and visibility</li>
+                    <li>Understand that visibility marketing is an investment in your work</li>
+                    <li>Write in any genre</li>
+                    <li>Are willing to implement changes based on what the data shows</li>
+                </ul>
+            </div>
+
+            <div class="fit-box fit-no">
+                <h3>We Are Probably Not the Right Fit If You...</h3>
+                <ul>
+                    <li>Want guaranteed bestseller status or specific sales numbers promised upfront</li>
+                    <li>Are looking for someone to "make you go viral" without strategic foundation</li>
+                    <li>Are not willing to adjust pricing, categories, or positioning based on market data</li>
+                    <li>Want a generic marketing package that looks the same for every author</li>
+                    <li>Have not yet finished writing your book</li>
+                    <li>Expect visibility results without any personal involvement in the process</li>
+                </ul>
+            </div>
+
+            <div class="author-categories">
+                <h3>Author Categories We Specialize In</h3>
+
+                <div class="category-card">
+                    <h4>Small Authors</h4>
+                    <p>One to two published books. Single-digit or low double-digit ratings. BSR in the millions. You need foundational visibility strategy to be discovered.</p>
+                </div>
+
+                <div class="category-card">
+                    <h4>Mid-Level Authors</h4>
+                    <p>Two to ten books. Some traction. Growth has plateaued and you cannot figure out why. You need strategic visibility optimization and audience expansion.</p>
+                </div>
+
+                <div class="category-card">
+                    <h4>Traditionally Published</h4>
+                    <p>Your publisher has moved to the next season's titles. You need supplemental, author-driven visibility strategies that work alongside what your publisher provides.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GENRE EXPERTISE -->
+    <section id="genres">
+        <div class="container">
+            <p class="section-label" style="text-align:center;">Genre Expertise</p>
+            <h2>We Learn Your Genre Before We Touch Your Visibility</h2>
+            <p class="genres-subtitle">Every genre has its own reader behavior, pricing norms, discovery ecosystem, and community dynamics.</p>
+
+            <div class="genre-card">
+                <h3>Historical Fiction</h3>
+                <p>Voracious, series-oriented, price-sensitive readers. Discovery via Goodreads lists, Facebook groups, and BookTok.</p>
+                <p class="genre-note">Pricing norm: $0.99 to $4.99 for discoverability</p>
+            </div>
+
+            <div class="genre-card">
+                <h3>Mystery & Thriller</h3>
+                <p>Series-loyal with high read-through rates and strong audiobook consumption. BookBub and mystery Facebook groups drive discovery and visibility.</p>
+                <p class="genre-note">Book 1 free or $0.99, sequels $3.99 to $5.99</p>
+            </div>
+
+            <div class="genre-card">
+                <h3>Romance</h3>
+                <p>Fastest consumption rate of any genre. Heavily KU-driven and trope-aware. BookTok and Bookstagram are essential for visibility.</p>
+                <p class="genre-note">Trope stacking and subgenre specificity are key</p>
+            </div>
+
+            <div class="genre-card">
+                <h3>Young Adult</h3>
+                <p>Trope-driven discovery with massive BookTok presence. SLJ, Junior Library Guild, and teacher networks matter for credibility and visibility.</p>
+                <p class="genre-note">Crossover adult readership is significant</p>
+            </div>
+
+            <div class="genre-card">
+                <h3>Children's Picture Books</h3>
+                <p>Parents and educators are the buyers. Instagram, Pinterest, YouTube read-alouds, and Waldorf/Montessori communities drive visibility.</p>
+                <p class="genre-note">Illustration quality is a primary discovery driver</p>
+            </div>
+
+            <div class="genre-card">
+                <h3>Poetry</h3>
+                <p>Community-driven and identity-aligned. Literary journals, Instagram, and reading communities are the visibility channels.</p>
+                <p class="genre-note">Award credentials carry significant weight</p>
+            </div>
+
+            <div class="genre-card">
+                <h3>Business & Nonfiction</h3>
+                <p>Problem-solution oriented with authority-driven purchasing. LinkedIn, podcasts, and corporate training departments are key for visibility.</p>
+                <p class="genre-note">Bulk/corporate sales can be a major revenue channel</p>
+            </div>
+
+            <div class="genre-card">
+                <h3>Memoir & Literary Fiction</h3>
+                <p>Word-of-mouth driven and book club friendly. Literary podcasts, indie bookstores, and Goodreads groups drive visibility.</p>
+                <p class="genre-note">Review quality matters more than review quantity</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section id="cases">
+        <div class="container">
+            <p class="section-label" style="text-align:center;">Real Analysis</p>
+            <h2>What Our Research Looks Like in Practice</h2>
+            <p class="cases-subtitle">Each example is based on real, publicly available Amazon data. This is the depth of analysis every author we work with receives.</p>
+
+            <div class="case-card">
+                <span class="case-label">Case Study 01</span>
+                <h3>The Award-Winning Western Nobody Can Buy</h3>
+                <p>A historical Western novelist who served as president of the Western Writers of America, won multiple Spur Award finalist honors and Will Rogers Medallions, and whose readers praised his ability to "paint sunsets with a fine flourish."</p>
+                <div class="case-stats">
+                    <div class="case-stat"><span class="case-stat-num">8</span><span class="case-stat-label">Ratings (4.5 Yrs)</span></div>
+                    <div class="case-stat"><span class="case-stat-num">7.5M+</span><span class="case-stat-label">Amazon BSR</span></div>
+                    <div class="case-stat"><span class="case-stat-num">$51.85</span><span class="case-stat-label">Only Price</span></div>
+                    <div class="case-stat"><span class="case-stat-num">4.6★</span><span class="case-stat-label">Avg Rating</span></div>
+                </div>
+                <div class="case-problems">
+                    <h4>Visibility Problems Identified</h4>
+                    <ul>
+                        <li>Available only as a $51.85 hardcover. No paperback. No Kindle edition. Priced out of the entire genre where readers expect $4.99 to $14.99.</li>
+                        <li>Award credentials invisible to consumer readers. No visibility funnel converting prestige into awareness.</li>
+                        <li>Two-book Western series with five children's titles reaching an entirely different audience. Zero cross-catalog visibility strategy.</li>
+                    </ul>
+                </div>
+                <div class="case-direction">
+                    <p class="case-direction-label">Strategic Visibility Direction</p>
+                    <p>Format expansion to accessible price points, credential-driven repositioning targeting Western fiction reader communities, backlist cross-pollination strategy connecting adult and children's audiences.</p>
+                </div>
+            </div>
+
+            <div class="case-card">
+                <span class="case-label">Case Study 02</span>
+                <h3>The WWII Novel Nobody Else Is Writing</h3>
+                <p>A debut novelist who wrote one of the very few WWII novels told from the Romani perspective, covering the Porajmos (the Romani genocide). Kirkus reviewed it. An academic expert endorsed it.</p>
+                <div class="case-stats">
+                    <div class="case-stat"><span class="case-stat-num">15</span><span class="case-stat-label">Ratings (2 Yrs)</span></div>
+                    <div class="case-stat"><span class="case-stat-num">$12.99</span><span class="case-stat-label">Kindle Price</span></div>
+                    <div class="case-stat"><span class="case-stat-num">$0.99-$3.99</span><span class="case-stat-label">Competitor Avg</span></div>
+                    <div class="case-stat"><span class="case-stat-num">3,798</span><span class="case-stat-label">Top Comp Ratings</span></div>
+                </div>
+                <div class="case-problems">
+                    <h4>Visibility Problems Identified</h4>
+                    <ul>
+                        <li>Priced at $12.99 in a category where top 20 competitors price at $0.99 to $3.99. Invisible to impulse buyers.</li>
+                        <li>Romani perspective, her greatest differentiator, not positioned in keywords, categories, or description for visibility.</li>
+                        <li>No audiobook in an audiobook-hungry genre. No email list. No system to reach readers when sequel arrives.</li>
+                    </ul>
+                </div>
+                <div class="case-direction">
+                    <p class="case-direction-label">Strategic Visibility Direction</p>
+                    <p>Pricing repositioning to competitive range, Romani-community and Holocaust-education outreach for visibility, keyword and category optimization, audiobook strategy, reader retention funnel.</p>
+                </div>
+            </div>
+
+            <div class="case-card">
+                <span class="case-label">Case Study 03</span>
+                <h3>The Hockey Romance That Predated the Boom</h3>
+                <p>A traditionally published YA author with trade reviews from Kirkus, Booklist, and SLJ comparing her to Jenny Han and Sarah Dessen. Published a YA hockey romance in March 2019.</p>
+                <div class="case-stats">
+                    <div class="case-stat"><span class="case-stat-num">145</span><span class="case-stat-label">Ratings (6 Yrs)</span></div>
+                    <div class="case-stat"><span class="case-stat-num">10,388</span><span class="case-stat-label">Top Comp Ratings</span></div>
+                    <div class="case-stat"><span class="case-stat-num">9+</span><span class="case-stat-label">Comp Series Books</span></div>
+                    <div class="case-stat"><span class="case-stat-num">2025</span><span class="case-stat-label">Still Getting 5★</span></div>
+                </div>
+                <div class="case-problems">
+                    <h4>Visibility Problems Identified</h4>
+                    <ul>
+                        <li>Published before BookTok hockey romance explosion. Never repositioned when competitors hit 3,000 to 7,000 ratings per book.</li>
+                        <li>Zero BookTok/Bookstagram presence in a BookTok-driven genre. Hits every trending trope but nobody in the community knows.</li>
+                        <li>New readers finding and loving the book in 2025 with no system to keep them connected.</li>
+                    </ul>
+                </div>
+                <div class="case-direction">
+                    <p class="case-direction-label">Strategic Visibility Direction</p>
+                    <p>BookTok and Bookstagram visibility campaign targeting hockey romance community, comp author audience strategy, backlist repositioning within the ongoing genre boom.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIFFERENCE -->
+    <section id="difference">
+        <div class="container">
+            <p class="section-label" style="text-align:center;">The Difference</p>
+            <h2>Why Authors Choose Beacon Chapter Circle</h2>
+
+            <div class="diff-item">
+                <p class="diff-number">01</p>
+                <h3>We Research Before We Pitch</h3>
+                <p>By the time we contact an author, we have already analyzed their BSR, category position, pricing, review patterns, competitive landscape, and audience pathways. Authors can tell the difference immediately.</p>
+            </div>
+
+            <div class="diff-item">
+                <p class="diff-number">02</p>
+                <h3>We Lead With Visibility Problems, Not Services</h3>
+                <p>We open by showing authors what we discovered about their specific market position. This builds trust through demonstrated expertise, not sales tactics.</p>
+            </div>
+
+            <div class="diff-item">
+                <p class="diff-number">03</p>
+                <h3>We Speak the Language of the Market</h3>
+                <p>Series read-through funnels. Comp author audience migration. Algorithmic repositioning. These are the real strategic concepts that drive book visibility.</p>
+            </div>
+
+            <div class="diff-item">
+                <p class="diff-number">04</p>
+                <h3>Every Genre Gets Equal Rigor</h3>
+                <p>A children's picture book deserves the same analytical depth as a WWII historical novel. The market dynamics differ. The rigor does not.</p>
+            </div>
+
+            <div class="diff-item">
+                <p class="diff-number">05</p>
+                <h3>We Are Honest About What Visibility Marketing Can Do</h3>
+                <p>Marketing cannot fix a bad book or guarantee bestseller status. What it can do is ensure a good book is positioned and presented to give it the best possible chance of being visible and found.</p>
+            </div>
+
+            <div class="diff-item">
+                <p class="diff-number">06</p>
+                <h3>We Read Your Reviews Like a Strategist</h3>
+                <p>When a reader says "this needs to be a program," she is telling you to create a workbook. When a reviewer names a comp author, he is identifying your target audience. We find these signals and build visibility from them.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARISON -->
+    <section id="comparison">
+        <div class="container">
+            <p class="section-label" style="text-align:center;">The Difference in Action</p>
+            <h2>Generic vs. What Beacon Chapter Circle Actually Says</h2>
+            <p class="comparison-subtitle">The difference is research.</p>
+
+            <div class="comparison-block">
+                <p class="generic-label">What Generic Marketers Say</p>
+                <p class="generic-text">"Your book has a lot of potential! I can help increase your visibility and grow your audience."</p>
+                <p class="actual-label">What Beacon Chapter Circle Actually Says</p>
+                <p class="actual-text">"Your 4.6 rating with only 8 reviews after 4.5 years suggests your readers love the writing but cannot find you. At $51.85 hardcover-only with no Kindle edition, you are priced out of a genre where readers expect to pay $4.99 to $14.99. Your Spur Award credentials and WWA presidency are powerful social proof that no potential reader ever sees."</p>
+            </div>
+
+            <div class="comparison-block">
+                <p class="generic-label">What Generic Marketers Say</p>
+                <p class="generic-text">"I help authors with book marketing and promotion. Would you like to schedule a call?"</p>
+                <p class="actual-label">What Beacon Chapter Circle Actually Says</p>
+                <p class="actual-text">"Your Kindle price is $12.99 in a category where The Keeper of Lost Daughters has 3,426 ratings at $0.99 and The Thirteenth Child has 2,375 ratings at $0.99. Every reviewer specifically calls out the Romani perspective as the reason they were drawn to your book, but that differentiator is not positioned in your keywords, categories, or description."</p>
+            </div>
+
+            <div class="comparison-block">
+                <p class="generic-label">What Generic Marketers Say</p>
+                <p class="generic-text">"Your book is great! Let me help you reach more readers with my proven marketing system."</p>
+                <p class="actual-label">What Beacon Chapter Circle Actually Says</p>
+                <p class="actual-text">"You published a YA hockey romance in 2019 before the genre exploded. Since then, Kenna King's Hawkeyes series has accumulated 3,000 to 7,000 ratings per book across 9+ titles. Your book hits every trope BookTok obsesses over. A reader posted a new 5-star review in March 2025. The audience has grown enormously. They just do not know you exist."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container">
+            <p class="section-label" style="text-align:center;">FAQ</p>
+            <h2>Questions You Might Have</h2>
+
+            <div class="faq-item">
+                <h3>How is Beacon Chapter Circle different from other book marketing services?</h3>
+                <p>Most book marketing services sell packages and skip the most important step: understanding your specific situation. We start with deep, data-driven research into your book's market position, competitive landscape, pricing, categories, reviews, and audience pathways. Every recommendation is built on what that research reveals, not on a template.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What genres do you work with?</h3>
+                <p>We work across genres including historical fiction, mystery and thriller, romance, young adult, children's picture books, poetry, business nonfiction, memoir, and literary fiction. Every genre has its own reader behavior, pricing norms, and discovery ecosystem. We study each one deeply before making visibility recommendations.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Do you work with self-published and traditionally published authors?</h3>
+                <p>Both, and the strategies differ. Self-published authors have full control over pricing, categories, and keywords. Traditionally published authors can still benefit enormously from platform building, community engagement, BookTok/Bookstagram visibility, and supplemental promotional efforts.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Will you guarantee specific sales numbers or bestseller status?</h3>
+                <p>No, and we would be suspicious of anyone who does. No honest marketer can guarantee specific sales outcomes. What we guarantee is that our research will be thorough, our analysis will be honest, and our visibility recommendations will be specific, actionable, and grounded in real market data.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How long does it take to see visibility results?</h3>
+                <p>Some changes produce immediate impact: fixing a miscategorized book or adjusting a dramatically out-of-range price can show BSR movement within days. Other strategies like building a newsletter or establishing BookTok presence compound over weeks and months. We will always be clear about which strategies are quick wins and which require patience.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What if I already tried marketing and it did not work?</h3>
+                <p>That usually means the strategy was not tailored to your specific book, genre, and audience. Generic approaches fail because they treat every book the same way. Our approach starts with understanding what makes your book unique, who your specific readers are, and which specific barriers are preventing visibility and discovery.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <p class="section-label" style="text-align:center;">Get in Touch</p>
+            <h2>Let's Start With Your Book</h2>
+            <p class="contact-subtitle">The first step is simple. Send us your book's Amazon link. We will take an initial look, completely free, no strings attached.</p>
+
+            <p class="contact-text">No sales pitch. No pressure. No automated responses. Just Calla, looking at your book, and giving you an honest first assessment of where your visibility stands and where it could go.</p>
+
+            <!-- ===== CONTACT FORM (Formspree) ===== -->
+            <div class="contact-form-wrapper">
+                <h3>Send Us Your Book for a Free Visibility Review</h3>
+                <p class="form-intro">Fill out the form below and Calla will personally review your submission and respond within 48 hours with genuine, thoughtful observations about your book's market position.</p>
+
+                <form class="contact-form" action="https://formspree.io/f/xkoveqvr" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" placeholder="Full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="book-title">Book Title <span class="required">*</span></label>
+                        <input type="text" id="book-title" name="book_title" placeholder="The title of your book" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="amazon-link">Amazon Link <span class="required">*</span></label>
+                        <input type="url" id="amazon-link" name="amazon_link" placeholder="https://www.amazon.com/dp/..." required>
+                        <p class="form-hint">Paste the full Amazon URL for your book</p>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="genre">Genre</label>
+                            <select id="genre" name="genre">
+                                <option value="" disabled selected>Select your genre</option>
+                                <option value="Historical Fiction">Historical Fiction</option>
+                                <option value="Mystery & Thriller">Mystery & Thriller</option>
+                                <option value="Romance">Romance</option>
+                                <option value="Young Adult">Young Adult</option>
+                                <option value="Children's Picture Book">Children's Picture Book</option>
+                                <option value="Poetry">Poetry</option>
+                                <option value="Business & Nonfiction">Business & Nonfiction</option>
+                                <option value="Memoir">Memoir</option>
+                                <option value="Literary Fiction">Literary Fiction</option>
+                                <option value="Fantasy">Fantasy</option>
+                                <option value="Science Fiction">Science Fiction</option>
+                                <option value="Horror">Horror</option>
+                                <option value="Self-Help">Self-Help</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="publishing-type">Publishing Type</label>
+                            <select id="publishing-type" name="publishing_type">
+                                <option value="" disabled selected>Select type</option>
+                                <option value="Self-Published">Self-Published</option>
+                                <option value="Traditionally Published">Traditionally Published</option>
+                                <option value="Hybrid Published">Hybrid Published</option>
+                                <option value="Small Press">Small Press</option>
+                                <option value="Not Yet Published">Not Yet Published</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="challenge">Your Biggest Visibility Challenge</label>
+                        <textarea id="challenge" name="biggest_challenge" placeholder="Tell us briefly what you're experiencing. For example: 'My book has great reviews but only 12 ratings after two years.' or 'I don't know how to reach readers in my genre.' or 'My sales flatlined after launch.'"></textarea>
+                        <p class="form-hint">Be as specific as you like. The more we understand, the more useful our initial review will be.</p>
+                    </div>
+
+                    <!-- Honeypot field for spam prevention -->
+                    <input type="text" name="_gotcha" style="display:none">
+
+                    <!-- Custom subject line for your inbox -->
+                    <input type="hidden" name="_subject" value="New Visibility Review Request — Beacon Chapter Circle">
+
+                    <button type="submit" class="submit-btn">Submit for Free Visibility Review</button>
+
+                    <div class="form-footer">
+                        <p><strong>What happens next:</strong> Calla personally reviews every submission. You will hear back within 48 hours with genuine, thoughtful observations about your book's market position and visibility. No automated responses. No sales funnels. Just real analysis.</p>
+                    </div>
+                </form>
+            </div>
+            <!-- ===== END CONTACT FORM ===== -->
+
+            <div class="contact-info">
+                <div class="contact-info-item">
+                    <p class="contact-info-label">Prefer Email Directly?</p>
+                    <p class="contact-info-value"><a href="mailto:calla.rowan.connects@gmail.com">calla.rowan.connects@gmail.com</a></p>
+                </div>
+                <div class="contact-info-item">
+                    <p class="contact-info-label">Response Time</p>
+                    <p class="contact-info-value">Within 48 hours, personally</p>
+                </div>
+                <div class="contact-info-item">
+                    <p class="contact-info-label">Location</p>
+                    <p class="contact-info-value">Remote, working with authors worldwide</p>
+                </div>
+            </div>
+
+            <div class="contact-promise">
+                <strong>Our promise:</strong> Calla personally reviews every submission. You will hear back within 48 hours with genuine, thoughtful observations about your book's market position and visibility. No automated responses. No sales funnels. Just real analysis of your book.
+            </div>
+
+            <div class="contact-cta">
+                <h3>To Get Started</h3>
+                <p>Use the form above, or email us directly with your book's Amazon link for a free initial visibility review. No obligation.</p>
+                <p>Email: <a href="mailto:calla.rowan.connects@gmail.com">calla.rowan.connects@gmail.com</a></p>
+                <p>Include: Your name, book title, Amazon link, your genre, and a brief description of your biggest visibility challenge.</p>
+
+                <div class="contact-final-quote">
+                    <p>"Your book is not the problem.<br>Your visibility is."</p>
+                    <span>Calla Rowan, Beacon Chapter Circle</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <img src="company-logo.png" alt="Beacon Chapter Circle" class="footer-logo-img">
+            <p class="footer-company">Beacon Chapter Circle</p>
+            <p class="footer-name">Calla Rowan</p>
+            <p class="footer-title">Book Marketing Strategist & Author Visibility Expert | Coordinator</p>
+            <p class="footer-tagline">"Your book is not the problem. Your visibility is."</p>
+            <p class="footer-email"><a href="mailto:calla.rowan.connects@gmail.com">calla.rowan.connects@gmail.com</a></p>
+            <p class="footer-copy">&copy; 2025 Beacon Chapter Circle. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleNav() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // Close mobile nav when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.background = 'rgba(26, 32, 44, 0.99)';
+            } else {
+                nav.style.background = 'rgba(26, 32, 44, 0.97)';
+            }
+        });
+    </script>
+
+</body>
+</html>
